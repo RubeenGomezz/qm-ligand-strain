@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qm-ligand-strain"
+version = "0.1.0"
+description = "QM/ML-accelerated bioactive ligand conformational strain and relaxed torsion profiler for CADD (RDKit + ORCA 7: GFN2-xTB, r2SCAN-3c, Skala)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Rubén Gómez Rodríguez"}]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "rdkit>=2023.9",
+]
+
+[project.scripts]
+qm-strain = "qm_ligand_strain.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

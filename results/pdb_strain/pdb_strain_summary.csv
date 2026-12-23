@@ -1,0 +1,4 @@
+drug,pdb_id,resname,target,name,charge,n_conformers_mmff,n_conformers_xtb,n_conformers_dft,mmff_strain_kcal,xtb_strain_kcal,dft_strain_kcal,ref_strain_kcal,risk_category,dft_boltzmann_top1
+Ibuprofen,1EQG,IBP,COX-1,ibuprofen_1eqg,-1,4,4,3,18.246043457465923,8.951167389209647,7.026264640240092,7.211601900909121,HIGH (>5 kcal/mol),0.43578068019882743
+Naproxen,3NT1,NPS,COX-2,naproxen_3nt1,-1,2,2,2,4.849803480491033,4.709948932472562,4.917669995129283,5.055048415327351,HIGH (>5 kcal/mol),0.9240165081186632
+Celecoxib,3LN1,CEL,COX-2,celecoxib_3ln1,0,4,4,1,19.62131585508636,10.062709753669543,13.797555635733612,10.755362687445306,HIGH (>5 kcal/mol),1.0

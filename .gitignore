@@ -1,0 +1,26 @@
+# Scratch / large ORCA work directories (only CSV summaries, SDFs, and figures are committed)
+work/
+*.gbw
+*.densities
+*.densitiesinfo
+*.tmp
+*.tmp.*
+*.opt
+*.engrad
+*.carthess
+*.bibtex
+*.property.txt
+*.log
+data/pdb_ligands/*.pdb
+
+# Python / build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

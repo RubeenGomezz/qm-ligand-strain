@@ -1,0 +1,4 @@
+fragment,label,n_angles,wb97xd4_barrier_kcal,r2scan3c_barrier_kcal,xtb2_barrier_kcal,mmff94s_barrier_kcal,mae_mmff_vs_wb97xd4_kcal,mae_xtb2_vs_wb97xd4_kcal,mae_r2scan3c_vs_wb97xd4_kcal
+benzamide,Benzamide (O=C-C_ar-C_ar),7,2.648,2.981,1.824,3.527,1.088,0.351,0.142
+2-phenylpyridine,2-Phenylpyridine (N-C_ar-C_ar-C_ar),7,2.770,3.647,2.436,3.115,0.334,0.162,0.318
+benzenesulfonamide,Benzenesulfonamide (N-S-C_ar-C_ar),7,2.673,3.081,1.396,5.063,2.522,0.571,0.154

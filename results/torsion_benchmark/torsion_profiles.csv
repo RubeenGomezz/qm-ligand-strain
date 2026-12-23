@@ -1,0 +1,22 @@
+fragment,label,angle_deg,mmff94s_kcal,xtb2_alpb_kcal,r2scan3c_cpcm_kcal,wb97xd4_cpcm_kcal
+benzamide,Benzamide (O=C-C_ar-C_ar),0.0,3.5268,0.4664,0.3119,0.3114
+benzamide,Benzamide (O=C-C_ar-C_ar),15.0,0.0000,0.2134,0.0618,0.0913
+benzamide,Benzamide (O=C-C_ar-C_ar),30.0,1.8151,0.0000,0.0000,0.0000
+benzamide,Benzamide (O=C-C_ar-C_ar),45.0,0.7871,0.2724,0.5554,0.4756
+benzamide,Benzamide (O=C-C_ar-C_ar),60.0,1.9115,0.9166,1.5888,1.3663
+benzamide,Benzamide (O=C-C_ar-C_ar),75.0,3.0715,1.5678,2.5980,2.2710
+benzamide,Benzamide (O=C-C_ar-C_ar),90.0,3.4820,1.8237,2.9812,2.6482
+2-phenylpyridine,2-Phenylpyridine (N-C_ar-C_ar-C_ar),0.0,0.1742,0.3891,0.6509,0.6555
+2-phenylpyridine,2-Phenylpyridine (N-C_ar-C_ar-C_ar),15.0,0.0080,0.1743,0.2769,0.3175
+2-phenylpyridine,2-Phenylpyridine (N-C_ar-C_ar-C_ar),30.0,0.0000,0.0000,0.0000,0.0000
+2-phenylpyridine,2-Phenylpyridine (N-C_ar-C_ar-C_ar),45.0,0.6494,0.3667,0.4791,0.3207
+2-phenylpyridine,2-Phenylpyridine (N-C_ar-C_ar-C_ar),60.0,1.7372,1.1905,1.6822,1.2603
+2-phenylpyridine,2-Phenylpyridine (N-C_ar-C_ar-C_ar),75.0,2.7156,2.0448,3.0461,2.3200
+2-phenylpyridine,2-Phenylpyridine (N-C_ar-C_ar-C_ar),90.0,3.1150,2.4363,3.6467,2.7699
+benzenesulfonamide,Benzenesulfonamide (N-S-C_ar-C_ar),0.0,0.2194,0.9139,3.0810,2.6731
+benzenesulfonamide,Benzenesulfonamide (N-S-C_ar-C_ar),15.0,0.0000,0.8171,2.8597,2.6376
+benzenesulfonamide,Benzenesulfonamide (N-S-C_ar-C_ar),30.0,5.0632,1.3960,1.4357,1.2005
+benzenesulfonamide,Benzenesulfonamide (N-S-C_ar-C_ar),45.0,3.6585,1.0023,0.9872,0.8495
+benzenesulfonamide,Benzenesulfonamide (N-S-C_ar-C_ar),60.0,2.6344,0.4620,0.4569,0.3949
+benzenesulfonamide,Benzenesulfonamide (N-S-C_ar-C_ar),75.0,2.0143,0.1045,0.1097,0.0992
+benzenesulfonamide,Benzenesulfonamide (N-S-C_ar-C_ar),90.0,1.7333,0.0000,0.0000,0.0000
